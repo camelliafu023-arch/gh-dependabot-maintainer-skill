@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Dependabot Maintainer"
+  short_description: "Triage Dependabot PRs, CI failures, and merge readiness."
+  default_prompt: "Use $gh-dependabot-maintainer to analyze this repo's Dependabot PRs and recommend what can safely move forward."
